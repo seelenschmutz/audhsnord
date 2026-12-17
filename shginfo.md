@@ -25,10 +25,7 @@ Die Treffen dauern zwei Stunden, in denen wir uns respektvoll miteinander und we
 
 Datum | Beginn 
 -------|------- 
-09.11. | 18.30 Uhr 
-23.11. | 18.30 Uhr
-14.12. | 18.30 Uhr
-28.12. | nach Absprache
+28.12. | 18.30 Uhr
 11.01. | 18.30 Uhr
 25.01. | 18.30 Uhr
 08.02. | 18.30 Uhr
